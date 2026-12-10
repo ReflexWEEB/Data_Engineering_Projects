@@ -19,10 +19,10 @@ The diagram shows the three worldwide analyses. A fourth query extends the proje
 
 | SQL query | Question answered |
 |---|---|
-| [01_top_demanded_skills.sql](./sql/01_top_demanded_skills.sql) | Which skills appear most often in each role? |
-| [02_top_paying_skills.sql](./sql/02_top_paying_skills.sql) | Which skills appear in postings with the highest median annual pay? |
-| [03_optimal_skills.sql](./sql/03_optimal_skills.sql) | How does the ranking change when demand and salary both count? |
-| [04_india_vs_global.sql](./sql/04_india_vs_global.sql) | Which skills appear more frequently in India than worldwide? |
+| [01_top_demanded_skills.sql](./01_top_demanded_skills.sql) | Which skills appear most often in each role? |
+| [02_top_paying_skills.sql](./02_top_paying_skills.sql) | Which skills appear in postings with the highest median annual pay? |
+| [03_optimal_skills.sql](./03_optimal_skills.sql) | How does the ranking change when demand and salary both count? |
+| [04_india_vs_global.sql](./04_india_vs_global.sql) | Which skills appear more frequently in India than worldwide? |
 
 ---
 
@@ -86,7 +86,7 @@ One posting can list several skills. For the regional comparison, I calculated t
 
 ## 🏗️ Analysis Overview
 
-### 1. [Most in-demand skills](./sql/01_top_demanded_skills.sql)
+### 1. [Most in-demand skills](./01_top_demanded_skills.sql)
 
 The first query counts distinct postings for each skill and ranks them within each role. It includes postings with and without salary data.
 
@@ -94,7 +94,7 @@ The first query counts distinct postings for each skill and ranks them within ea
 
 **SQL ranked first in three roles.** Data Engineer postings mentioned SQL 233,132 times and Python 224,102 times. Excel ranked second for both analyst roles, while Python led Data Science with 208,130 postings.
 
-### 2. [Highest-paying skills](./sql/02_top_paying_skills.sql)
+### 2. [Highest-paying skills](./02_top_paying_skills.sql)
 
 The second query ranks skills by median annual salary in USD. Each skill needs at least 50 distinct salary-disclosing postings for that role. The query excludes ten common workplace tools, including Word, Slack and PowerPoint.
 
@@ -102,7 +102,7 @@ The second query ranks skills by median annual salary in USD. Each skill needs a
 
 **Sample size changes how I interpret the ranking.** Data Engineer postings mentioning Mongo had a median salary of $201,000 across 243 postings. Kafka had a lower median of $147,500 but appeared in 1,991 postings, more than eight times as many.
 
-### 3. [Skills balancing demand and salary](./sql/03_optimal_skills.sql)
+### 3. [Skills balancing demand and salary](./03_optimal_skills.sql)
 
 The third query ranks each skill using the following formula.
 
@@ -116,7 +116,7 @@ Here, `demand` counts distinct postings with annual pay, and `salary` is their m
 
 **Python ranked first for Data Engineers** with a $133,000 median across 7,004 postings. Spark came second, followed by AWS and Kafka. SQL led both analyst roles.
 
-### 4. [India vs. global skill demand](./sql/04_india_vs_global.sql)
+### 4. [India vs. global skill demand](./04_india_vs_global.sql)
 
 The fourth query ranks skills independently in each market, then selects India’s top ten for each role. It measures the share of all postings for that role mentioning each skill. The global benchmark includes India.
 
