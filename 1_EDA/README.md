@@ -60,19 +60,19 @@ One posting can list several skills. For the regional comparison, I calculated t
 
 ```text
 .
-├── README.md
-├── sql/
+├── 1_EDA/
 │   ├── 01_top_demanded_skills.sql
 │   ├── 02_top_paying_skills.sql
 │   ├── 03_optimal_skills.sql
-│   └── 04_india_vs_global.sql
-└── images/
-    ├── workflow.webp
-    ├── warehouse.webp
-    ├── top_demanded_skills.webp
-    ├── top_paying_skills.webp
-    ├── optimal_skills.webp
-    └── india_vs_global.webp
+│   ├── 04_india_vs_global.sql
+│   └── README.md
+└── Resources/
+    ├── 1_1_Project1_EDA.png
+    ├── 1_2_Data_Warehouse.png
+    ├── india_vs_global.png
+    ├── optimal_skills.png
+    ├── top_demanded_skills.png
+    └── top_paying_skills.png
 ```
 
 ---
