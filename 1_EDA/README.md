@@ -28,7 +28,14 @@ The diagram shows the three worldwide analyses. A fourth query extends the proje
 
 ## 🧩 Problem & Context
 
-A candidate choosing what to learn next may get different answers depending on the metric. For Data Engineers, SQL led by posting volume, Mongo led by median salary, and Python ranked first when both measures counted. I compared all three rankings and then checked how well global demand reflected opportunities in India.
+Job market analysts need to answer questions like:
+
+- 🎯 **Most in-demand:** *Which skills are most in-demand for data related roles?*  
+- 💰 **Highest paid:** *Which skills command the highest salaries?*  
+- ⚖️ **Best trade-off:** *What is the optimal skill set balancing demand and compensation?*
+- 🌎 **India VS Global:** *Which skills appear more frequently in India's data job market than worldwide?*
+
+This project analyzes a **data warehouse** built using a star schema design. The warehouse structure consists of:
 
 ### Data warehouse
 
